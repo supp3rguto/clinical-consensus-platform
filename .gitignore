@@ -1,0 +1,31 @@
+# OS & IDEs
+.DS_Store
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Java / Maven
+control-plane/target/
+*.jar
+*.war
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Frontend / Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.vercel/
