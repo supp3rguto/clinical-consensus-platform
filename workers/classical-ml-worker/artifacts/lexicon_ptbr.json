@@ -1,0 +1,42 @@
+{
+  "version": "lexicon-ptbr-v1",
+  "severity_order": ["ATTEMPT", "BEHAVIOR", "IDEATION", "INDICATOR"],
+  "categories": {
+    "ATTEMPT": [
+      "tentei me matar",
+      "tentei tirar minha vida",
+      "tentei suicidio",
+      "overdose",
+      "sobrevivi a tentativa",
+      "ja tentei acabar com tudo"
+    ],
+    "BEHAVIOR": [
+      "me corto",
+      "automutilacao",
+      "me machuco",
+      "carta de despedida",
+      "comprei remedios para",
+      "planejei como fazer"
+    ],
+    "IDEATION": [
+      "quero morrer",
+      "nao quero mais viver",
+      "vontade de sumir",
+      "sumir de tudo",
+      "acabar com a minha vida",
+      "pensamentos suicidas",
+      "desistir de viver",
+      "nao aguento mais viver"
+    ],
+    "INDICATOR": [
+      "depressao",
+      "ansiedade",
+      "terapia",
+      "sem esperanca",
+      "vazio",
+      "sozinho",
+      "crise",
+      "tristeza profunda"
+    ]
+  }
+}
